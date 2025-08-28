@@ -1,0 +1,2 @@
+# neoscript.sh
+BAsh basic
